@@ -1,3 +1,2 @@
 # First Python-project-
-Learning GitHub 
-Hello! I'm learning to use Github 
+A Data Analysis project for JC Penney using Python
